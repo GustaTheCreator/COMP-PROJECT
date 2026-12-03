@@ -1,0 +1,27 @@
+INT
+IDENTIFIER(main)
+LPAR
+VOID
+RPAR
+LBRACE
+DOUBLE
+IDENTIFIER(x_1)
+ASSIGN
+DECIMAL(.5)
+SEMI
+IF
+LPAR
+IDENTIFIER(x_1)
+GE
+NATURAL(10)
+LAND
+IDENTIFIER(x_1)
+NE
+NATURAL(3)
+RPAR
+RETURN
+NATURAL(0)
+SEMI
+ERROR at line 7, column 5: Unrecognized character '@'
+RBRACE
+ERROR at line 9, column 1: Unterminated comment
